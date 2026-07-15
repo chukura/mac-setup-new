@@ -1,1 +1,602 @@
-[]
+[
+  {
+    "name": "aom",
+    "addedAt": "2026-07-15T20:19:13.137Z"
+  },
+  {
+    "name": "apr",
+    "addedAt": "2026-07-15T20:19:14.724Z"
+  },
+  {
+    "name": "apr-util",
+    "addedAt": "2026-07-15T20:19:16.174Z"
+  },
+  {
+    "name": "argon2",
+    "addedAt": "2026-07-15T20:19:17.481Z"
+  },
+  {
+    "name": "aribb24",
+    "addedAt": "2026-07-15T20:19:18.497Z"
+  },
+  {
+    "name": "autoconf",
+    "addedAt": "2026-07-15T20:19:19.420Z"
+  },
+  {
+    "name": "brotli",
+    "addedAt": "2026-07-15T20:19:20.902Z"
+  },
+  {
+    "name": "ca-certificates",
+    "addedAt": "2026-07-15T20:19:23.615Z"
+  },
+  {
+    "name": "cairo",
+    "addedAt": "2026-07-15T20:19:28.838Z"
+  },
+  {
+    "name": "certifi",
+    "addedAt": "2026-07-15T20:19:29.344Z"
+  },
+  {
+    "name": "cffi",
+    "addedAt": "2026-07-15T20:19:32.760Z"
+  },
+  {
+    "name": "cjson",
+    "addedAt": "2026-07-15T20:19:34.893Z"
+  },
+  {
+    "name": "composer",
+    "addedAt": "2026-07-15T20:19:36.651Z"
+  },
+  {
+    "name": "crane",
+    "addedAt": "2026-07-15T20:19:37.902Z"
+  },
+  {
+    "name": "cryptography",
+    "addedAt": "2026-07-15T20:19:39.014Z"
+  },
+  {
+    "name": "curl",
+    "addedAt": "2026-07-15T20:19:41.518Z"
+  },
+  {
+    "name": "dav1d",
+    "addedAt": "2026-07-15T20:19:42.418Z"
+  },
+  {
+    "name": "ffmpeg",
+    "addedAt": "2026-07-15T20:19:43.284Z"
+  },
+  {
+    "name": "flac",
+    "addedAt": "2026-07-15T20:19:43.947Z"
+  },
+  {
+    "name": "fontconfig",
+    "addedAt": "2026-07-15T20:19:44.616Z"
+  },
+  {
+    "name": "freetds",
+    "addedAt": "2026-07-15T20:19:46.907Z"
+  },
+  {
+    "name": "freetype",
+    "addedAt": "2026-07-15T20:19:47.653Z"
+  },
+  {
+    "name": "frei0r",
+    "addedAt": "2026-07-15T20:19:48.658Z"
+  },
+  {
+    "name": "fribidi",
+    "addedAt": "2026-07-15T20:19:49.150Z"
+  },
+  {
+    "name": "gcc",
+    "addedAt": "2026-07-15T20:19:50.154Z"
+  },
+  {
+    "name": "gd",
+    "addedAt": "2026-07-15T20:19:52.903Z"
+  },
+  {
+    "name": "gettext",
+    "addedAt": "2026-07-15T20:19:53.643Z"
+  },
+  {
+    "name": "gh",
+    "addedAt": "2026-07-15T20:19:54.293Z"
+  },
+  {
+    "name": "giflib",
+    "addedAt": "2026-07-15T20:19:55.108Z"
+  },
+  {
+    "name": "glib",
+    "addedAt": "2026-07-15T20:19:55.780Z"
+  },
+  {
+    "name": "gmp",
+    "addedAt": "2026-07-15T20:19:56.552Z"
+  },
+  {
+    "name": "gnutls",
+    "addedAt": "2026-07-15T20:19:58.601Z"
+  },
+  {
+    "name": "graphite2",
+    "addedAt": "2026-07-15T20:19:59.335Z"
+  },
+  {
+    "name": "harfbuzz",
+    "addedAt": "2026-07-15T20:19:59.852Z"
+  },
+  {
+    "name": "highway",
+    "addedAt": "2026-07-15T20:20:00.536Z"
+  },
+  {
+    "name": "icu4c@77",
+    "addedAt": "2026-07-15T20:20:01.704Z"
+  },
+  {
+    "name": "icu4c@78",
+    "addedAt": "2026-07-15T20:20:02.346Z"
+  },
+  {
+    "name": "imath",
+    "addedAt": "2026-07-15T20:20:04.037Z"
+  },
+  {
+    "name": "isl",
+    "addedAt": "2026-07-15T20:20:04.660Z"
+  },
+  {
+    "name": "jpeg-turbo",
+    "addedAt": "2026-07-15T20:20:05.560Z"
+  },
+  {
+    "name": "jpeg-xl",
+    "addedAt": "2026-07-15T20:20:07.455Z"
+  },
+  {
+    "name": "krb5",
+    "addedAt": "2026-07-15T20:20:08.300Z"
+  },
+  {
+    "name": "lame",
+    "addedAt": "2026-07-15T20:20:09.069Z"
+  },
+  {
+    "name": "leptonica",
+    "addedAt": "2026-07-15T20:20:09.809Z"
+  },
+  {
+    "name": "libarchive",
+    "addedAt": "2026-07-15T20:20:10.510Z"
+  },
+  {
+    "name": "libass",
+    "addedAt": "2026-07-15T20:20:11.342Z"
+  },
+  {
+    "name": "libavif",
+    "addedAt": "2026-07-15T20:20:14.048Z"
+  },
+  {
+    "name": "libb2",
+    "addedAt": "2026-07-15T20:20:14.635Z"
+  },
+  {
+    "name": "libbluray",
+    "addedAt": "2026-07-15T20:20:15.370Z"
+  },
+  {
+    "name": "libdeflate",
+    "addedAt": "2026-07-15T20:20:16.031Z"
+  },
+  {
+    "name": "libevent",
+    "addedAt": "2026-07-15T20:20:16.712Z"
+  },
+  {
+    "name": "libidn2",
+    "addedAt": "2026-07-15T20:20:17.360Z"
+  },
+  {
+    "name": "liblinear",
+    "addedAt": "2026-07-15T20:20:18.036Z"
+  },
+  {
+    "name": "libmicrohttpd",
+    "addedAt": "2026-07-15T20:20:21.218Z"
+  },
+  {
+    "name": "libmpc",
+    "addedAt": "2026-07-15T20:20:21.943Z"
+  },
+  {
+    "name": "libnghttp2",
+    "addedAt": "2026-07-15T20:20:22.567Z"
+  },
+  {
+    "name": "libogg",
+    "addedAt": "2026-07-15T20:20:23.208Z"
+  },
+  {
+    "name": "libpng",
+    "addedAt": "2026-07-15T20:20:23.840Z"
+  },
+  {
+    "name": "libpq",
+    "addedAt": "2026-07-15T20:20:24.400Z"
+  },
+  {
+    "name": "librist",
+    "addedAt": "2026-07-15T20:20:25.077Z"
+  },
+  {
+    "name": "libsamplerate",
+    "addedAt": "2026-07-15T20:20:26.285Z"
+  },
+  {
+    "name": "libsndfile",
+    "addedAt": "2026-07-15T20:20:31.044Z"
+  },
+  {
+    "name": "libsodium",
+    "addedAt": "2026-07-15T20:20:31.844Z"
+  },
+  {
+    "name": "libsoxr",
+    "addedAt": "2026-07-15T20:20:32.476Z"
+  },
+  {
+    "name": "libssh",
+    "addedAt": "2026-07-15T20:20:33.243Z"
+  },
+  {
+    "name": "libssh2",
+    "addedAt": "2026-07-15T20:20:33.919Z"
+  },
+  {
+    "name": "libtasn1",
+    "addedAt": "2026-07-15T20:20:34.515Z"
+  },
+  {
+    "name": "libtiff",
+    "addedAt": "2026-07-15T20:20:48.287Z"
+  },
+  {
+    "name": "libtommath",
+    "addedAt": "2026-07-15T20:20:49.133Z"
+  },
+  {
+    "name": "libtool",
+    "addedAt": "2026-07-15T20:20:51.702Z"
+  },
+  {
+    "name": "libudfread",
+    "addedAt": "2026-07-15T20:20:52.375Z"
+  },
+  {
+    "name": "libunibreak",
+    "addedAt": "2026-07-15T20:20:52.966Z"
+  },
+  {
+    "name": "libunistring",
+    "addedAt": "2026-07-15T20:20:53.602Z"
+  },
+  {
+    "name": "libvidstab",
+    "addedAt": "2026-07-15T20:20:54.135Z"
+  },
+  {
+    "name": "libvmaf",
+    "addedAt": "2026-07-15T20:20:54.793Z"
+  },
+  {
+    "name": "libvorbis",
+    "addedAt": "2026-07-15T20:20:57.810Z"
+  },
+  {
+    "name": "libvpx",
+    "addedAt": "2026-07-15T20:20:58.346Z"
+  },
+  {
+    "name": "libx11",
+    "addedAt": "2026-07-15T20:20:59.652Z"
+  },
+  {
+    "name": "libxau",
+    "addedAt": "2026-07-15T20:21:00.352Z"
+  },
+  {
+    "name": "libxcb",
+    "addedAt": "2026-07-15T20:21:00.812Z"
+  },
+  {
+    "name": "libxdmcp",
+    "addedAt": "2026-07-15T20:21:01.382Z"
+  },
+  {
+    "name": "libxext",
+    "addedAt": "2026-07-15T20:21:02.193Z"
+  },
+  {
+    "name": "libxrender",
+    "addedAt": "2026-07-15T20:21:04.478Z"
+  },
+  {
+    "name": "libyaml",
+    "addedAt": "2026-07-15T20:21:05.265Z"
+  },
+  {
+    "name": "libzip",
+    "addedAt": "2026-07-15T20:21:05.902Z"
+  },
+  {
+    "name": "little-cms2",
+    "addedAt": "2026-07-15T20:21:06.977Z"
+  },
+  {
+    "name": "lua",
+    "addedAt": "2026-07-15T20:21:08.510Z"
+  },
+  {
+    "name": "lz4",
+    "addedAt": "2026-07-15T20:21:09.237Z"
+  },
+  {
+    "name": "lzo",
+    "addedAt": "2026-07-15T20:21:10.787Z"
+  },
+  {
+    "name": "m4",
+    "addedAt": "2026-07-15T20:21:11.544Z"
+  },
+  {
+    "name": "mariadb-connector-c",
+    "addedAt": "2026-07-15T20:21:12.400Z"
+  },
+  {
+    "name": "mbedtls@3",
+    "addedAt": "2026-07-15T20:21:12.972Z"
+  },
+  {
+    "name": "memo",
+    "addedAt": "2026-07-15T20:21:13.683Z"
+  },
+  {
+    "name": "mpdecimal",
+    "addedAt": "2026-07-15T20:21:14.534Z"
+  },
+  {
+    "name": "mpfr",
+    "addedAt": "2026-07-15T20:21:17.837Z"
+  },
+  {
+    "name": "mpg123",
+    "addedAt": "2026-07-15T20:21:18.648Z"
+  },
+  {
+    "name": "net-snmp",
+    "addedAt": "2026-07-15T20:21:24.044Z"
+  },
+  {
+    "name": "nettle",
+    "addedAt": "2026-07-15T20:21:26.209Z"
+  },
+  {
+    "name": "nmap",
+    "addedAt": "2026-07-15T20:21:26.873Z"
+  },
+  {
+    "name": "nvm",
+    "addedAt": "2026-07-15T20:21:28.037Z"
+  },
+  {
+    "name": "oniguruma",
+    "addedAt": "2026-07-15T20:21:28.735Z"
+  },
+  {
+    "name": "openblas",
+    "addedAt": "2026-07-15T20:21:32.081Z"
+  },
+  {
+    "name": "opencore-amr",
+    "addedAt": "2026-07-15T20:21:32.609Z"
+  },
+  {
+    "name": "openexr",
+    "addedAt": "2026-07-15T20:21:33.196Z"
+  },
+  {
+    "name": "openjpeg",
+    "addedAt": "2026-07-15T20:21:33.661Z"
+  },
+  {
+    "name": "openjph",
+    "addedAt": "2026-07-15T20:21:34.418Z"
+  },
+  {
+    "name": "openldap",
+    "addedAt": "2026-07-15T20:21:35.346Z"
+  },
+  {
+    "name": "openssl@3",
+    "addedAt": "2026-07-15T20:21:36.018Z"
+  },
+  {
+    "name": "opus",
+    "addedAt": "2026-07-15T20:21:38.693Z"
+  },
+  {
+    "name": "p11-kit",
+    "addedAt": "2026-07-15T20:21:39.472Z"
+  },
+  {
+    "name": "pango",
+    "addedAt": "2026-07-15T20:21:40.143Z"
+  },
+  {
+    "name": "pcre2",
+    "addedAt": "2026-07-15T20:21:41.070Z"
+  },
+  {
+    "name": "php",
+    "addedAt": "2026-07-15T20:21:42.153Z"
+  },
+  {
+    "name": "pixman",
+    "addedAt": "2026-07-15T20:21:43.410Z"
+  },
+  {
+    "name": "postgresql@15",
+    "addedAt": "2026-07-15T20:21:44.210Z"
+  },
+  {
+    "name": "postgresql@17",
+    "addedAt": "2026-07-15T20:21:50.349Z"
+  },
+  {
+    "name": "pycparser",
+    "addedAt": "2026-07-15T20:21:51.058Z"
+  },
+  {
+    "name": "python@3.13",
+    "addedAt": "2026-07-15T20:21:51.723Z"
+  },
+  {
+    "name": "r",
+    "addedAt": "2026-07-15T20:21:52.468Z"
+  },
+  {
+    "name": "rav1e",
+    "addedAt": "2026-07-15T20:21:53.264Z"
+  },
+  {
+    "name": "rclone",
+    "addedAt": "2026-07-15T20:21:53.956Z"
+  },
+  {
+    "name": "readline",
+    "addedAt": "2026-07-15T20:21:54.910Z"
+  },
+  {
+    "name": "redis",
+    "addedAt": "2026-07-15T20:21:59.324Z"
+  },
+  {
+    "name": "remindctl",
+    "addedAt": "2026-07-15T20:22:00.153Z"
+  },
+  {
+    "name": "rtmpdump",
+    "addedAt": "2026-07-15T20:22:01.416Z"
+  },
+  {
+    "name": "rubberband",
+    "addedAt": "2026-07-15T20:22:02.393Z"
+  },
+  {
+    "name": "sdl2",
+    "addedAt": "2026-07-15T20:22:05.293Z"
+  },
+  {
+    "name": "snappy",
+    "addedAt": "2026-07-15T20:22:06.080Z"
+  },
+  {
+    "name": "snowflake-cli",
+    "addedAt": "2026-07-15T20:22:06.967Z"
+  },
+  {
+    "name": "speex",
+    "addedAt": "2026-07-15T20:22:07.961Z"
+  },
+  {
+    "name": "sqlite",
+    "addedAt": "2026-07-15T20:22:08.688Z"
+  },
+  {
+    "name": "srt",
+    "addedAt": "2026-07-15T20:22:09.550Z"
+  },
+  {
+    "name": "summarize",
+    "addedAt": "2026-07-15T20:22:10.307Z"
+  },
+  {
+    "name": "svt-av1",
+    "addedAt": "2026-07-15T20:22:13.612Z"
+  },
+  {
+    "name": "tcl-tk",
+    "addedAt": "2026-07-15T20:22:14.691Z"
+  },
+  {
+    "name": "terraform",
+    "addedAt": "2026-07-15T20:22:15.297Z"
+  },
+  {
+    "name": "tesseract",
+    "addedAt": "2026-07-15T20:22:16.038Z"
+  },
+  {
+    "name": "theora",
+    "addedAt": "2026-07-15T20:22:17.914Z"
+  },
+  {
+    "name": "tidy-html5",
+    "addedAt": "2026-07-15T20:22:18.574Z"
+  },
+  {
+    "name": "unbound",
+    "addedAt": "2026-07-15T20:22:19.226Z"
+  },
+  {
+    "name": "unixodbc",
+    "addedAt": "2026-07-15T20:22:19.909Z"
+  },
+  {
+    "name": "webp",
+    "addedAt": "2026-07-15T20:22:21.419Z"
+  },
+  {
+    "name": "x264",
+    "addedAt": "2026-07-15T20:22:22.103Z"
+  },
+  {
+    "name": "x265",
+    "addedAt": "2026-07-15T20:22:23.024Z"
+  },
+  {
+    "name": "xorgproto",
+    "addedAt": "2026-07-15T20:22:31.770Z"
+  },
+  {
+    "name": "xvid",
+    "addedAt": "2026-07-15T20:22:40.876Z"
+  },
+  {
+    "name": "xz",
+    "addedAt": "2026-07-15T20:22:42.937Z"
+  },
+  {
+    "name": "zeromq",
+    "addedAt": "2026-07-15T20:22:44.181Z"
+  },
+  {
+    "name": "zimg",
+    "addedAt": "2026-07-15T20:22:44.937Z"
+  },
+  {
+    "name": "zstd",
+    "addedAt": "2026-07-15T20:22:46.584Z"
+  }
+]

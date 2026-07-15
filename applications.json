@@ -1,1 +1,132 @@
-[]
+[
+  {
+    "name": "Amphetamine",
+    "type": "mas",
+    "addedAt": "2026-07-15T20:14:39.187Z",
+    "id": "com.if.Amphetamine"
+  },
+  {
+    "name": "ColorSlurp",
+    "type": "mas",
+    "addedAt": "2026-07-15T20:14:50.183Z",
+    "id": "com.IdeaPunch.ColorSlurp"
+  },
+  {
+    "name": "DaisyDisk",
+    "type": "mas",
+    "addedAt": "2026-07-15T20:14:52.969Z",
+    "id": "com.daisydiskapp.DaisyDisk"
+  },
+  {
+    "name": "Hidden Bar",
+    "type": "mas",
+    "addedAt": "2026-07-15T20:14:55.291Z",
+    "id": "com.dwarvesv.minimalbar"
+  },
+  {
+    "name": "ngrok",
+    "type": "cask",
+    "addedAt": "2026-07-15T20:15:00.150Z"
+  },
+  {
+    "name": "WhatsApp",
+    "type": "mas",
+    "addedAt": "2026-07-15T20:15:11.387Z",
+    "id": "net.whatsapp.WhatsApp"
+  },
+  {
+    "name": "affinity",
+    "type": "cask",
+    "addedAt": "2026-07-15T20:15:24.659Z"
+  },
+  {
+    "name": "claude",
+    "type": "cask",
+    "addedAt": "2026-07-15T20:15:50.339Z"
+  },
+  {
+    "name": "cursor",
+    "type": "cask",
+    "addedAt": "2026-07-15T20:15:56.487Z"
+  },
+  {
+    "name": "dbeaverlite",
+    "type": "cask",
+    "addedAt": "2026-07-15T20:15:59.930Z"
+  },
+  {
+    "name": "docker-desktop",
+    "type": "cask",
+    "addedAt": "2026-07-15T20:16:03.610Z"
+  },
+  {
+    "name": "fork",
+    "type": "cask",
+    "addedAt": "2026-07-15T20:16:12.911Z"
+  },
+  {
+    "name": "google-chrome",
+    "type": "cask",
+    "addedAt": "2026-07-15T20:16:17.327Z"
+  },
+  {
+    "name": "itsycal",
+    "type": "cask",
+    "addedAt": "2026-07-15T20:16:24.691Z"
+  },
+  {
+    "name": "notion-calendar",
+    "type": "cask",
+    "addedAt": "2026-07-15T20:16:36.423Z"
+  },
+  {
+    "name": "postman",
+    "type": "cask",
+    "addedAt": "2026-07-15T20:16:40.025Z"
+  },
+  {
+    "name": "protonvpn",
+    "type": "cask",
+    "addedAt": "2026-07-15T20:16:43.306Z"
+  },
+  {
+    "name": "raycast",
+    "type": "cask",
+    "addedAt": "2026-07-15T20:16:48.247Z"
+  },
+  {
+    "name": "slack",
+    "type": "cask",
+    "addedAt": "2026-07-15T20:16:53.291Z"
+  },
+  {
+    "name": "spotify",
+    "type": "cask",
+    "addedAt": "2026-07-15T20:16:56.336Z"
+  },
+  {
+    "name": "stats",
+    "type": "cask",
+    "addedAt": "2026-07-15T20:16:59.595Z"
+  },
+  {
+    "name": "termius",
+    "type": "cask",
+    "addedAt": "2026-07-15T20:17:02.408Z"
+  },
+  {
+    "name": "vivaldi",
+    "type": "cask",
+    "addedAt": "2026-07-15T20:17:07.492Z"
+  },
+  {
+    "name": "vlc",
+    "type": "cask",
+    "addedAt": "2026-07-15T20:17:09.517Z"
+  },
+  {
+    "name": "warp",
+    "type": "cask",
+    "addedAt": "2026-07-15T20:17:12.334Z"
+  }
+]
